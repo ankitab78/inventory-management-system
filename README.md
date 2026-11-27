@@ -9,7 +9,7 @@ A modern, responsive inventory management dashboard built with **React** and **V
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](src/dashboard.png)
 
 ### Products
 ![Products](screenshots/product.png)
