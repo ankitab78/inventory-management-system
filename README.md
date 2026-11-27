@@ -2,8 +2,6 @@
 
 A modern, responsive inventory management dashboard built with **React** and **Vite**. Nexora helps users explore and manage product inventory, monitor stock levels, record stock movements, and view inventory reports through a clean dashboard experience.
 
-> **Portfolio project:** This application currently uses demo/mock authentication and browser-based data storage. It is built as a showcase project and is not intended for production use with sensitive business data.
-
 ---
 
 ## 📸 Screenshots
@@ -112,10 +110,10 @@ src/
 
 ## 👩‍💻 About the Project
 
-Nexora was developed as a frontend portfolio project to demonstrate practical React development, reusable components, UI state management, routing, form handling, inventory workflows, and responsive design.
+Nexora was developed as a frontend project to demonstrate practical React development, reusable components, UI state management, routing, form handling, inventory workflows, and responsive design.
 
 ---
 
 ## 📄 License
 
-This project is available for learning and portfolio demonstration. If you reuse or adapt it, please provide appropriate attribution to the original repository.
+This project is available for learning and portfolio demonstration. If you reuse or adapt it, kindly provide appropriate attribution to the original repository.
