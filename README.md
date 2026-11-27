@@ -12,13 +12,13 @@ A modern, responsive inventory management dashboard built with **React** and **V
 ![Dashboard](src/dashboard.png)
 
 ### Products
-![Products](screenshots/product.png)
+![Products](src/product.png)
 
 ### Stock Movements
-![Stock Movements](screenshots/stock.png)
+![Stock Movements](src/stock.png)
 
 ### Login
-![Login](screenshots/login.png)
+![Login](src/login.png)
 
 ## ✨ Features
 
